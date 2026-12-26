@@ -35,18 +35,12 @@ export default function Certifications() {
               className="glass-card group flex flex-col overflow-hidden rounded-3xl p-0 text-left transition hover:-translate-y-2 hover:border-violet-400/50"
             >
               {/* Mini Certificate Preview */}
-              <div className="relative h-44 shrink-0 overflow-hidden bg-gradient-to-br from-violet-600 via-fuchsia-500 to-cyan-500">
-                <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(255,255,255,0.25),transparent_40%)]" />
-
-                <div className="absolute inset-0 flex flex-col items-center justify-center">
-                  <div className="mb-4 grid h-16 w-16 place-items-center rounded-full bg-white/15 backdrop-blur-md">
-                    <Award className="text-white" size={28} />
-                  </div>
-
-                  <p className="text-4xl font-black tracking-wider text-white">
-                    {cert.abbreviation}
-                  </p>
-                </div>
+              <div className="relative aspect-[16/10] shrink-0 overflow-hidden border-b border-white/10 bg-zinc-900">
+                <img
+                  src={cert.image}
+                  alt={cert.title}
+                  className="h-full w-full object-contain"
+                />
               </div>
 
               <div className="flex flex-1 flex-col p-6">

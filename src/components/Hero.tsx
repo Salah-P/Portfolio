@@ -62,7 +62,7 @@ export default function Hero() {
             transition={{ duration: 0.6 }}
             className="mb-4 font-semibold uppercase tracking-[0.3em] text-violet-300"
           >
-            Emerging AI & ML Professional
+            Data and AI Engineer
           </motion.p>
 
           <motion.h1
@@ -124,7 +124,7 @@ export default function Hero() {
 
           <div className="grid grid-cols-2 gap-5">
             <div className="glass-card rounded-3xl p-5">
-              <p className="text-4xl font-black text-white">6+</p>
+              <p className="text-4xl font-black text-white">5</p>
               <p className="mt-2 text-sm text-zinc-400">
                 Industry Internships
               </p>

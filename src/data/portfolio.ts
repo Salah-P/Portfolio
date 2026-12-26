@@ -158,17 +158,6 @@ export const experience = [
   },
   {
     role: "Intern",
-    company: "Conneqtion Group",
-    location: "Dubai",
-    period: "Jan 2025 - May 2025",
-    points: [
-      "Configured Core HR, Absence Management, enterprise structures, and approval workflows in Oracle Fusion HCM.",
-      "Managed employee records, roles, AORs, and bulk uploads with HDL.",
-      "Applied REST APIs and PL/SQL for HCM data integration and validation.",
-    ],
-  },
-  {
-    role: "Intern",
     company: "Smart Navigation Systems",
     location: "Abu Dhabi",
     period: "Jan 2025 - Apr 2025",
